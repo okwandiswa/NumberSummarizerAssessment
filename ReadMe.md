@@ -19,7 +19,7 @@
 ### Assumptions
 1. JUnit 5 in pom.xml
 2. Tests expect collect("1,a,2") and other invalid inputs to throw a NumberFormatException
-3. Tests expect collect(1 2 3) to throw an exception since elements are not comma-separated
+3. Tests expect collect("1 2 3") to throw an exception since elements are not comma-separated
 
 
 
